@@ -2,7 +2,7 @@
 
 Zero-dependency Go CLI to decode and inspect **Microsoft Entra ID** JWTs 100% locally — highlighting `tid`, `oid`, `scp`, `roles`, `aud`, `azp`/`appid`, expiry countdowns, and optional `--require-scope` checks for CI/CD and local debugging.
 
-> **Browser version:** Try it offline in your browser at [rockautomaton / tools#jwt](https://yellow-water-08d0f590f.5.azurestaticapps.net/tools.html#jwt).
+> **Browser version:** Try it offline in your browser at [www.rockautomaton.com/tools#jwt](https://www.rockautomaton.com/tools#jwt).
 
 ## Install & Run
 
